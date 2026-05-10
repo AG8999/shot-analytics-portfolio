@@ -4,7 +4,7 @@
 
 A complete analytics workflow that transforms 30,697 raw, messy basketball shot records into interactive Power BI insights using **Snowflake**, **SQL**, and a **Star Schema** data model.
 
-[![Live Dashboard](https://img.shields.io/badge/Power%20BI-Live%20Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiMmMzMDJkMDQtZDNkMi00Y2Y5LWJiMzgtM2M5NjkyMTFiYjY0IiwidCI6IjMyYzcyYWI0LWFmYTUtNGVlNy05MjIyLWI3ZjhmYjM4ZDA2ZiJ9&pageName=28d426f888ee95ec6799)
+[![Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMmMzMDJkMDQtZDNkMi00Y2Y5LWJiMzgtM2M5NjkyMTFiYjY0IiwidCI6IjMyYzcyYWI0LWFmYTUtNGVlNy05MjIyLWI3ZjhmYjM4ZDA2ZiJ9&pageName=28d426f888ee95ec6799)
 
 ---
 
@@ -44,7 +44,7 @@ This covers the full stack: Snowflake setup, raw ingestion via staged CSV, data 
 
 **Open the published Power BI dashboard:**
 
-[https://app.powerbi.com/view?r=eyJrIjoiMmMzMDJkMDQtZDNkMi00Y2Y5LWJiMzgtM2M5NjkyMTFiYjY0IiwidCI6IjMyYzcyYWI0LWFmYTUtNGVlNy05MjIyLWI3ZjhmYjM4ZDA2ZiJ9&pageName=28d426f888ee95ec6799](https://app.powerbi.com/view?r=eyJrIjoiMmMzMDJkMDQtZDNkMi00Y2Y5LWJiMzgtM2M5NjkyMTFiYjY0IiwidCI6IjMyYzcyYWI0LWFmYTUtNGVlNy05MjIyLWI3ZjhmYjM4ZDA2ZiJ9&pageName=28d426f888ee95ec6799)
+[Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMmMzMDJkMDQtZDNkMi00Y2Y5LWJiMzgtM2M5NjkyMTFiYjY0IiwidCI6IjMyYzcyYWI0LWFmYTUtNGVlNy05MjIyLWI3ZjhmYjM4ZDA2ZiJ9&pageName=28d426f888ee95ec6799)
 
 The dashboard enables:
 - Opponent-wise shot performance breakdown
